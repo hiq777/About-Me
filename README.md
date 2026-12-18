@@ -2,7 +2,7 @@
 
 <!-- BANNER -->
 <p align="center">
-  <img src="./standard_2.jpg" alt="HIQ Banner" width="100%" />
+  <img src="./standard.jpg" alt="HIQ Banner" width="100%" />
 </p>
 
 <h1 align="center">Hello World</h1>
