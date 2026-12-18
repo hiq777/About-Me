@@ -2,7 +2,7 @@
 
 <!-- BANNER -->
 <p align="center">
-  <img src="./standard.jpg" alt="HIQ Banner" width="100%" />
+  <img src="./standard.gif" alt="HIQ Banner" width="100%" />
 </p>
 
 <h1 align="center">Hello World</h1>
@@ -22,15 +22,15 @@
 
 ### 📊 Thống kê GitHub
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=<USERNAME>&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<USERNAME>&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hiq777&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiq777&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
 
 ### 📬 Liên hệ
 <p align="left">
-  <a href="https://github.com/<USERNAME>">
+  <a href="https://github.com/hiq777">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:youremail@example.com">
