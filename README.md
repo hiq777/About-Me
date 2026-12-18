@@ -1,44 +1,40 @@
-# About Me Mr.Q777
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200">
+  
+  <style>
+    @keyframes pulse {
+      0% { filter: drop-shadow(0 0 5px #0fb7d4) drop-shadow(0 0 10px #0fb7d4); }
+      50% { filter: drop-shadow(0 0 15px #0fb7d4) drop-shadow(0 0 30px #0fb7d4); }
+      100% { filter: drop-shadow(0 0 5px #0fb7d4) drop-shadow(0 0 10px #0fb7d4); }
+    }
+    .glowing-text {
+      animation: pulse 2s infinite;
+    }
+  </style>
 
-<!-- BANNER: Chọn 1 trong 2 dòng dưới đây cho khớp vị trí file ảnh trong repo -->
-<p align="center">
-  <img src="./standard.jpg" alt="HIQ Banner" width="100%" />
-</p>
-<!-- Nếu ảnh nằm trong thư mục assets thì dùng dòng này thay thế:
-<p align="center">
-  <img src="./assets/standard.jpg" alt="HIQ Banner" width="100%" />
-</p>
--->
+  <defs>
+    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur"/>
+    </filter>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"/>
+      <stop offset="100%"/>
+    </linearGradient>
+  </defs>
 
-<h1 align="center">Hello World</h1>
+  <rect width="100%" height="100%" fill="url(#bg)" rx="15" ry="15"/>
+  
+  <rect x="0" y="195" width="1000" height="5" fill="#0fb7d4"/>
 
----
-
-### 🛠️ Công nghệ & Ngôn ngữ
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
----
-
-### 📊 Thống kê GitHub
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=<USERNAME>&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<USERNAME>&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-### 📬 Liên hệ
-<p align="left">
-  <a href="https://github.com/<hiq777>">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:youngqi777@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="90" fill="#0fb7d4" class="glowing-text" letter-spacing="4">
+    HiQ
+  </text>
+  
+  
+  
+  <rect x="50" y="90" width="10" height="20" fill="#2a2a2a"/>
+  <rect x="70" y="90" width="10" height="20" fill="#2a2a2a"/>
+  <rect x="920" y="90" width="10" height="20" fill="#2a2a2a"/>
+  <rect x="940" y="90" width="10" height="20" fill="#2a2a2a"/>
+</svg>
